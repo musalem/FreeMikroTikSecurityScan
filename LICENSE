@@ -1,0 +1,122 @@
+MusaleM Source-Available License (MSAL) v1.0
+
+Copyright (c) 2026 Mustafa Shaheen / MusaleM for Software. All rights reserved.
+"MusaleM" and the MusaleM logo are trademarks of the Licensor.
+
+The source code is published so that it can be read, studied, built and used
+under the terms below. It is NOT open source software. All rights not expressly
+granted are reserved by the Licensor.
+
+1. DEFINITIONS
+
+   "Software"  means FreeMikroTikSecurityScan, including its source code,
+               binaries, documentation and all accompanying files.
+   "Licensor"  means Mustafa Shaheen, doing business as MusaleM for Software.
+   "You"       means the individual or legal entity exercising rights under
+               this License.
+   "Branding Assets" means the MusaleM name, logos, icons and images included
+               in the Software (including, without limitation, the files in
+               the Resources folder and mss.ico).
+   "Commercial Use" means any use intended for or directed toward commercial
+               advantage or monetary compensation, including selling, licensing,
+               bundling, hosting as a service, or using the Software to provide
+               paid services to third parties.
+
+2. GRANT OF LICENSE
+
+   Subject to your continued compliance with this License, the Licensor grants
+   You a worldwide, non-exclusive, non-transferable, royalty-free license to:
+
+   (a) view and study the source code;
+   (b) build and run the Software for personal, educational, research, or
+       internal use within your own organization, on devices and networks that
+       You own or are authorized in writing to assess;
+   (c) modify the source code for the uses described in (b); and
+   (d) fork the public repository on the hosting platform where it is published,
+       solely for the purpose of studying it or preparing contributions,
+       provided this License and all notices remain intact.
+
+3. RESTRICTIONS
+
+   You may not, without the Licensor's prior written permission:
+
+   (a) distribute, publish, sublicense, sell, rent, lease or otherwise make the
+       Software, or any modified version of it (in source or binary form),
+       available to third parties, except as permitted by Section 2(d);
+   (b) use the Software for Commercial Use;
+   (c) remove, alter or obscure any copyright, license, attribution or
+       trademark notice;
+   (d) present the Software, or a derivative of it, as your own work, or
+       rebrand it;
+   (e) use the Branding Assets or the Licensor's names or trademarks for any
+       purpose other than accurately identifying the origin of the Software.
+       No license to the Branding Assets is granted;
+   (f) use the Software against any device, network or system that You do not
+       own or are not explicitly authorized to test, or in violation of any
+       applicable law or regulation; or
+   (g) use the Software, in whole or in part, to build a competing product or
+       service.
+
+4. MODIFICATIONS AND OWNERSHIP
+
+   The Licensor retains all right, title and interest in the Software. Your
+   modifications are permitted for the uses in Section 2, but You may not
+   relicense the Software or any portion of it. Nothing in this License
+   transfers ownership of the Software to You.
+
+5. CONTRIBUTIONS
+
+   If You voluntarily submit a contribution (code, documentation, or ideas) to
+   the Licensor, You grant the Licensor a perpetual, worldwide, irrevocable,
+   royalty-free, sublicensable license to use, modify, publish, distribute and
+   relicense that contribution, in any form and under any license, including
+   commercially. You confirm that You have the right to grant this license.
+
+6. TERMINATION
+
+   This License terminates automatically if You breach it. For a breach that
+   is capable of remedy, the License is reinstated if You cure the breach within
+   thirty (30) days of written notice from the Licensor. Upon termination You
+   must stop using the Software and delete all copies in your possession.
+   Sections 3, 4, 5, 7, 8, 9 and 10 survive termination.
+
+7. NO WARRANTY
+
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE, ACCURACY AND NON-INFRINGEMENT. The
+   Software reports indicators only; it does not guarantee that a device is
+   secure or free from compromise.
+
+8. LIMITATION OF LIABILITY
+
+   TO THE MAXIMUM EXTENT PERMITTED BY LAW, IN NO EVENT SHALL THE LICENSOR BE
+   LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN CONTRACT, TORT
+   OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR ITS
+   USE, INCLUDING LOSS OF DATA, SERVICE INTERRUPTION OR DAMAGE TO ANY DEVICE
+   OR NETWORK.
+
+9. RESPONSIBLE USE
+
+   You are solely responsible for ensuring that your use of the Software is
+   lawful and authorized. You will indemnify the Licensor against claims
+   arising from your unauthorized or unlawful use of the Software.
+
+10. GENERAL
+
+   This License is governed by the laws of the Arab Republic of Egypt, and the
+   competent courts of Egypt have jurisdiction over any dispute arising from
+   it. If any provision is held unenforceable, the remaining provisions remain
+   in effect. This License is the entire agreement concerning the Software and
+   may only be modified in writing signed by the Licensor. The English text of
+   this License prevails over any translation.
+
+11. COMMERCIAL LICENSING AND CONTACT
+
+   For permission to use the Software commercially, to redistribute it, or for
+   any other use not granted above, contact:
+
+   Mustafa Shaheen - MusaleM for Software
+   Email:    m.shaheenx@gmail.com
+   WhatsApp: https://wa.me/201223084810
+   Website:  https://musalem.github.io/store

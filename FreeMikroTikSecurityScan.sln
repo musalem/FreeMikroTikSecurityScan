@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio 15
+VisualStudioVersion = 15.0.27703.2000
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FreeMikroTikSecurityScan", "FreeMikroTikSecurityScan\FreeMikroTikSecurityScan.csproj", "{DCB5F7E6-F716-493E-9373-D708A4D028BE}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Debug|x86 = Debug|x86
+		Release|Any CPU = Release|Any CPU
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{DCB5F7E6-F716-493E-9373-D708A4D028BE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DCB5F7E6-F716-493E-9373-D708A4D028BE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DCB5F7E6-F716-493E-9373-D708A4D028BE}.Debug|x86.ActiveCfg = Debug|x86
+		{DCB5F7E6-F716-493E-9373-D708A4D028BE}.Debug|x86.Build.0 = Debug|x86
+		{DCB5F7E6-F716-493E-9373-D708A4D028BE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DCB5F7E6-F716-493E-9373-D708A4D028BE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DCB5F7E6-F716-493E-9373-D708A4D028BE}.Release|x86.ActiveCfg = Release|x86
+		{DCB5F7E6-F716-493E-9373-D708A4D028BE}.Release|x86.Build.0 = Release|x86
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {2CD0A2C7-DE62-4CC0-B473-E44A847D1C0D}
+	EndGlobalSection
+EndGlobal
