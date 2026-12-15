@@ -1,14 +1,3 @@
-﻿//-----------------------------------------------------------------------
-// <copyright file="FreeMikroTikSecurityScan" company="MusaleM">
-//     Author: Mustafa Shaheen 
-//     Copyright (c) 2025 All rights reserved.
-//               ::: EasyVouch :::
-//       ::: MADE WITH LOVE FROM EGYPT :::
-//        :::  m.shaheenx@gmail.com  :::
-//          :::  002 01223084810  :::
-// </copyright>
-//-----------------------------------------------------------------------
-
 using System;
 using System.Collections.Generic;
 using System.Diagnostics;
